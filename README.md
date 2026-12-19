@@ -2,6 +2,8 @@
 
 A responsive, single-page profile card for **Ayush Kumar**, an AI Engineer and Python Developer based in Kolkata, India.
 
+**Live site:** [avefold-profile-card.onrender.com](https://avefold-profile-card.onrender.com)
+
 ## About the page
 
 The profile highlights experience building Python-based AI applications, LLM workflows, retrieval-augmented generation (RAG) systems, and multi-agent automation. It presents three areas of focus: Python, LLM & RAG, and FastAPI.
@@ -25,3 +27,5 @@ The page works as a static file; no server or package installation is needed.
 
 - `index.html` — page markup, styles, and JavaScript
 - `README.md` — project overview and instructions
+
+
